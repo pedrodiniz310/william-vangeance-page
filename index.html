@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WILLIAM VANGEANCE — Alvorecer Dourado</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Bebas+Neue&family=Inter:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Camadas de efeito (ruído + cursor) -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg fixed-top custom-navbar animate__animated animate__fadeInDown">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="#hero">
+        <span class="brand-mark">✦</span> WILLIAM<span class="brand-dot">.</span>VANGEANCE
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">01 — Identidade</a></li>
+          <li class="nav-item"><a class="nav-link" href="#world">02 — Magia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cards">03 — Detalhes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quote">04 — Vingança</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="#cards">Ver grimório →</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="flow-section hero-section" data-flow-section>
+    <div class="flow-inner" data-flow-inner>
+
+      <header class="hero-header">
+        <p class="hero-label">01 — Capitão · Alvorecer Dourado</p>
+        <p class="hero-jp">ウィリアム・ヴァンジャンス</p>
+      </header>
+
+      <hr class="hero-divider">
+
+      <!-- Palco estilo reika: personagem central + nome horizontal atrás + info nos cantos -->
+      <div class="hero-portrait-stage animate__animated animate__fadeIn">
+
+        <!-- Texto gigante horizontal atrás de tudo -->
+        <div class="hero-name-bg" aria-hidden="true">
+          <span class="hero-bg-word">Vangeance</span>
+        </div>
+
+        <!-- Nome em script no canto superior esquerdo -->
+        <h1 class="hero-script-name">William</h1>
+
+        <!-- Badge no canto superior direito -->
+        <div class="hero-level-badge">CAP — 27</div>
+
+        <!-- Retrato central com aura -->
+        <figure class="hero-portrait" aria-label="Retrato de William Vangeance">
+          <div class="hero-portrait-aura" aria-hidden="true">
+            <div class="aura-glow"></div>
+            <div class="aura-ring"></div>
+            <div class="aura-ring aura-ring--inner"></div>
+          </div>
+          <img src="imagens/william.png" alt="William Vangeance, capitão do Alvorecer Dourado"
+               onerror="this.classList.add('missing'); this.removeAttribute('src');">
+        </figure>
+
+        <!-- Info canto inferior esquerdo -->
+        <div class="hero-meta-left">
+          <p class="hero-handle">william.exe</p>
+          <p class="hero-meta-text">
+            Capitão do <strong>Alvorecer Dourado</strong>.<br>
+            Líder mais condecorado<br>
+            do Reino do Trevo.
+          </p>
+        </div>
+
+        <!-- Info canto inferior direito -->
+        <div class="hero-meta-right">
+          <p class="hero-jp-deco">復讐の影が<br>世界樹に宿る。</p>
+          <a href="#world" class="btn-yellow animate__animated animate__pulse animate__infinite">
+            Conhecer →
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-stamp">
+        <span>EST.</span>
+        <strong>2015</strong>
+        <span>BLACK CLOVER</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORLD TREE MAGIC ============ -->
+  <section id="world" class="flow-section worldtree-section" data-flow-section>
+    <div class="flow-inner" data-flow-inner>
+
+      <header class="hero-header">
+        <p class="hero-label light">02 — World Tree Magic · 世界樹</p>
+        <p class="hero-jp light">攻撃と回復</p>
+      </header>
+
+      <hr class="hero-divider light">
+
+      <h2 class="worldtree-title animate__animated animate__zoomIn">
+        World<br>
+        Tree<br>
+        Magic
+      </h2>
+
+      <hr class="hero-divider light">
+
+      <div class="worldtree-grid">
+        <div class="wt-block">
+          <p class="wt-label">Manifestação</p>
+          <p class="wt-text">
+            Árvores monumentais brotam ao chamado do grimório — proteção viva,
+            tão antiga quanto a primeira floresta do reino.
+          </p>
+        </div>
+        <div class="wt-block">
+          <p class="wt-label">Modo Ofensivo</p>
+          <p class="wt-text">
+            Raízes que perfuram, galhos que esmagam. Quando William ordena,
+            a floresta caminha junto.
+          </p>
+        </div>
+        <div class="wt-block">
+          <p class="wt-label">Apex</p>
+          <p class="wt-text">
+            <em>Mistilteinn</em> — uma única árvore cobre uma cidade inteira.
+            Cura, abrigo e julgamento sob o mesmo dossel.
+          </p>
+        </div>
+      </div>
+
+      <hr class="hero-divider light">
+
+      <p class="worldtree-quote">
+        "A árvore não decide quem vive sob sua sombra. <span class="accent">Ela apenas cresce.</span>"
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CARDS ============ -->
+  <section id="cards" class="flow-section cards-section" data-flow-section>
+    <div class="flow-inner" data-flow-inner>
+
+      <header class="hero-header">
+        <p class="hero-label">03 — Detalhes do Capitão · 三つの顔</p>
+        <p class="hero-jp">グリモワール</p>
+      </header>
+
+      <hr class="hero-divider">
+
+      <h2 class="cards-title">
+        Três faces.<br>
+        <span class="cards-title-outline">Um homem.</span>
+      </h2>
+
+      <hr class="hero-divider">
+
+      <div class="row g-4 mt-2">
+
+        <div class="col-lg-4 col-md-6">
+          <article class="card manga-card animate__animated animate__slideInLeft">
+            <div class="card-number">01</div>
+            <div class="card-img-wrapper">
+              <img src="/imagens/grimorio.png" class="card-img-top" alt="Grimório dourado">
+              <span class="card-tag">グリモワール</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Grimório</h5>
+              <p class="card-text">
+                Folhas de quatro pontas reveladas em ouro. Cada página invoca
+                uma forma diferente da World Tree — desde brotos discretos até
+                gigantes que tocam o céu.
+              </p>
+              <a href="#" class="btn-vangeance" data-modal="grimorio">Página seguinte →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <article class="card manga-card animate__animated animate__fadeInUp">
+            <div class="card-number">02</div>
+            <div class="card-img-wrapper">
+              <img src="/imagens/mask.png" class="card-img-top" alt="Máscara branca">
+              <span class="card-tag">仮面</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">A Máscara</h5>
+              <p class="card-text">
+                Esconde a cicatriz que divide o rosto. Patolli compartilha do mesmo
+                corpo — duas almas trançadas como raízes de um mesmo tronco antigo.
+              </p>
+              <a href="#" class="btn-vangeance" data-modal="mascara">Olhar abaixo →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <article class="card manga-card animate__animated animate__slideInRight">
+            <div class="card-number">03</div>
+            <div class="card-img-wrapper">
+              <img src="/imagens/alvorecer.png" class="card-img-top" alt="Aurora dourada">
+              <span class="card-tag">金色の夜明け</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Alvorecer Dourado</h5>
+              <p class="card-text">
+                Esquadrão de elite — o brilho da aurora antes que o sol nasça.
+                William comanda com nobreza e calma absoluta sob os trajes brancos.
+              </p>
+              <a href="#" class="btn-vangeance" data-modal="alvorecer">Entrar na ordem →</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUOTE ============ -->
+  <section id="quote" class="flow-section quote-section" data-flow-section>
+    <div class="flow-inner" data-flow-inner>
+
+      <header class="hero-header">
+        <p class="hero-label light">04 — Vingança · 復讐</p>
+        <p class="hero-jp light">最後の言葉</p>
+      </header>
+
+      <hr class="hero-divider light">
+
+      <blockquote class="quote-text animate__animated animate__fadeIn">
+        "Eu sou a árvore que cresceu nas <span class="accent">cinzas</span> —
+        e a sombra que se lembra <span class="accent">de tudo</span>."
+      </blockquote>
+
+      <hr class="hero-divider light">
+
+      <p class="quote-attribution">— William Vangeance · Capitão · Alvorecer Dourado</p>
+
+      <div class="decorative-text deco-quote">VANGEANCE · 復讐 · VANGEANCE</div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container-fluid px-4">
+      <div class="row g-4 align-items-start">
+
+        <div class="col-md-5">
+          <h3 class="footer-title">WILLIAM<span class="text-yellow">.</span>VANGEANCE</h3>
+          <p class="footer-tagline">
+            Fan-site — projeto escolar baseado em Black Clover.
+            Construído com tipografia, ruído e um pouco de magia.
+          </p>
+        </div>
+
+        <div class="col-md-3 col-6">
+          <p class="footer-subtitle">Mapa</p>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#hero">Identidade</a></li>
+            <li><a href="#world">Magia</a></li>
+            <li><a href="#cards">Detalhes</a></li>
+            <li><a href="#quote">Vingança</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-6">
+          <p class="footer-subtitle">Créditos</p>
+          <p class="footer-credits">
+            Personagem: <strong>Black Clover</strong> — Yūki Tabata<br>
+            Layout fan-art para uso educacional.<br>
+            Tipos: Cinzel Decorative · Bebas Neue · Noto Serif JP
+          </p>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider">
+      <p class="footer-bottom">© 2026 · BOOTSTRAP × ANIMATE.CSS × GSAP</p>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL: GRIMÓRIO ============ -->
+  <div id="modal-grimorio" class="lore-modal" aria-hidden="true" role="dialog" aria-label="Grimório de William Vangeance">
+    <div class="lore-backdrop" data-close-modal></div>
+    <div class="grimorio-wrap">
+      <button class="modal-close-btn" data-close-modal aria-label="Fechar">✕ FECHAR</button>
+      <div class="grimorio-book">
+
+        <!-- Página esquerda -->
+        <div class="book-page book-page--left">
+          <p class="book-ornament-top">✦ · GRIMÓRIO · ✦</p>
+          <div class="book-img-wrapper">
+            <img src="imagens/grimorio.png" alt="Grimório de quatro folhas dourado"
+                 onerror="this.style.display='none'">
+          </div>
+          <h2 class="book-main-title">Grimório</h2>
+          <p class="book-kanji">四葉のグリモワール</p>
+          <hr class="book-rule">
+          <p class="book-body-text">
+            Revelado em ouro puro quando William alcançou o cume de seu poder mágico. As quatro folhas representam um laço com o divino — sorte, esperança, amor e coragem inscritas em cada página.
+          </p>
+          <p class="book-body-text">
+            Cada feitiço invoca uma manifestação viva da floresta primordial, como se cada árvore que já existiu tivesse gravado seu nome nas bordas do livro.
+          </p>
+          <p class="book-body-text">
+            O grimório não escolhe o mago. Ele o <em>reconhece</em>.
+          </p>
+          <div class="book-seal">
+            <span class="seal-name">William Vangeance</span>
+            <span class="seal-kanji">ウィリアム・ヴァンジャンス</span>
+          </div>
+        </div>
+
+        <!-- Espinha do livro -->
+        <div class="book-spine-center"></div>
+
+        <!-- Página direita -->
+        <div class="book-page book-page--right">
+          <p class="spells-header">✦ Feitiços Registrados ✦</p>
+          <hr class="book-rule">
+
+          <div class="spell-entry">
+            <span class="spell-roman">I</span>
+            <div>
+              <p class="spell-name">World Tree Magic:<br>Compound Brambles</p>
+              <p class="spell-desc">Galhos emergem como correntes vivas — prendem, perfuram e sufocam qualquer adversário que ouse avançar.</p>
+            </div>
+          </div>
+
+          <div class="spell-entry">
+            <span class="spell-roman">II</span>
+            <div>
+              <p class="spell-name">World Tree Magic:<br>Mistilteinn</p>
+              <p class="spell-desc">Uma única árvore cobre uma cidade inteira. Cura aliados, devora inimigos. O ápice da magia da floresta.</p>
+            </div>
+          </div>
+
+          <div class="spell-entry">
+            <span class="spell-roman">III</span>
+            <div>
+              <p class="spell-name">World Tree Magic:<br>Ever-Crawling Treeline</p>
+              <p class="spell-desc">A floresta avança como muralha viva — lenta, imparável e abrangente em sua destruição.</p>
+            </div>
+          </div>
+
+          <div class="spell-entry">
+            <span class="spell-roman">IV</span>
+            <div>
+              <p class="spell-name">World Tree Magic:<br>Grand Silvan Sanctuary</p>
+              <p class="spell-desc">Cura em massa sob o dossel sagrado. Raízes que restauram o que foi destruído na batalha.</p>
+            </div>
+          </div>
+
+          <hr class="book-rule book-rule--bottom">
+          <p class="book-page-num">— Página I —</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: MÁSCARA ============ -->
+  <div id="modal-mascara" class="lore-modal" aria-hidden="true" role="dialog" aria-label="A Máscara de William Vangeance">
+    <div class="lore-backdrop" data-close-modal></div>
+    <div class="mascara-wrap">
+      <button class="modal-close-btn" data-close-modal aria-label="Fechar">✕ FECHAR</button>
+
+      <div class="mascara-panel">
+
+        <!-- Lado William -->
+        <div class="mascara-half mascara-half--william">
+          <p class="mascara-label">— William —</p>
+          <div class="mascara-img-wrap">
+            <img src="imagens/william1.png" alt="William Vangeance"
+                 onerror="this.src='imagens/william.png'">
+          </div>
+          <div class="mascara-info">
+            <p class="mascara-role">O Capitão</p>
+            <hr class="mascara-rule">
+            <p class="mascara-text">
+              Gentil, leal, nascido de berço humilde. William carrega a gratidão de uma vida resgatada pela magia — e o peso de um rosto que o mundo nunca deveria ver.
+            </p>
+            <p class="mascara-text">
+              A máscara branca não esconde a cicatriz. Esconde a <em>história</em>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Fratura central -->
+        <div class="mascara-crack">
+          <div class="crack-line"></div>
+          <span class="crack-symbol">⟁</span>
+        </div>
+
+        <!-- Lado Patolli -->
+        <div class="mascara-half mascara-half--patolli">
+          <p class="mascara-label">— Patolli —</p>
+          <div class="mascara-img-wrap">
+            <img src="imagens/william2.png" alt="Patolli"
+                 onerror="this.src='imagens/mask.png'">
+          </div>
+          <div class="mascara-info">
+            <p class="mascara-role">O Fantasma</p>
+            <hr class="mascara-rule">
+            <p class="mascara-text">
+              Élfico. Determinado. Carregando séculos de ira por um povo esquecido. Patolli habitou o mesmo corpo como uma sombra que aguardava seu momento.
+            </p>
+            <p class="mascara-text">
+              Duas almas trançadas como raízes de um mesmo tronco antigo.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="mascara-footer-quote">
+        "Não existe fronteira entre nós — <span class="accent">somos a mesma cicatriz.</span>"
+      </p>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: ALVORECER DOURADO ============ -->
+  <div id="modal-alvorecer" class="lore-modal" aria-hidden="true" role="dialog" aria-label="Alvorecer Dourado">
+    <div class="lore-backdrop" data-close-modal></div>
+    <div class="alvorecer-wrap">
+      <button class="modal-close-btn modal-close-btn--dark" data-close-modal aria-label="Fechar">✕ FECHAR</button>
+
+      <div class="alvorecer-header">
+        <p class="alvorecer-kana">金色の夜明け</p>
+        <h2 class="alvorecer-title">Alvorecer<br>Dourado</h2>
+        <p class="alvorecer-rank">✦ Esquadrão Nº 1 · Reino do Trevo ✦</p>
+      </div>
+
+      <hr class="alvorecer-rule">
+
+      <div class="alvorecer-body">
+
+        <div class="alvorecer-description">
+          <div class="alvorecer-img-wrap">
+            <img src="imagens/alvorecer.png" alt="Alvorecer Dourado"
+                 onerror="this.style.display='none'">
+          </div>
+          <p class="alvorecer-text">
+            O mais prestigiado esquadrão mágico do Reino do Trevo. Formado pelos nobres de maior poder e potencial, o Alvorecer Dourado representa o pináculo da ordem — a vanguarda que nunca recua.
+          </p>
+          <p class="alvorecer-text">
+            Sob o comando de William Vangeance, o esquadrão manteve a primeira posição por anos consecutivos, até que a aurora que prometia brilhar eterno foi testada pela guerra e pela traição.
+          </p>
+        </div>
+
+        <div class="alvorecer-roster">
+          <p class="roster-title">✦ Membros Notáveis ✦</p>
+          <ul class="roster-list">
+            <li class="roster-entry roster-entry--captain">
+              <span class="roster-rank">Capitão</span>
+              <span class="roster-name">William Vangeance</span>
+            </li>
+            <li class="roster-entry">
+              <span class="roster-rank">Membro Elite</span>
+              <span class="roster-name">Yuno</span>
+            </li>
+            <li class="roster-entry">
+              <span class="roster-rank">Membro Elite</span>
+              <span class="roster-name">Klaus Lunettes</span>
+            </li>
+            <li class="roster-entry">
+              <span class="roster-rank">Membro Elite</span>
+              <span class="roster-name">Mimosa Vermillion</span>
+            </li>
+            <li class="roster-entry">
+              <span class="roster-rank">Membro</span>
+              <span class="roster-name">Alecdora Sandler</span>
+            </li>
+            <li class="roster-entry">
+              <span class="roster-rank">Membro</span>
+              <span class="roster-name">Letoile Becquerel</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="alvorecer-emblem" aria-hidden="true">金色の夜明け</div>
+    </div>
+  </div>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
